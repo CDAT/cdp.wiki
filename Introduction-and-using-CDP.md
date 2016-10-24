@@ -1,7 +1,7 @@
 # Introduction
 The Community Diagnostics Package (CDP) is a framework for creating new climate diagnostic software. Any diagnostics software that uses CDP should contain the following classes which inherit from their CDP counterparts.
 
-[A basic diagram of the struct of CDP and any CDP derived diagnostics package](http://i.imgur.com/npqU6am.png)
+[A basic diagram of the structure of CDP and any CDP derived diagnostics package](http://i.imgur.com/npqU6am.png)
 
 * **Parser**: If needed for a given diagnostics package, a developer can implement a command line parser which inherits from `CDPParser`. `CDPParser` is basically `ArgumentParser` with a few default arguments such as `-p` for the parameter file. The `CDPParser` has the ability to override the values from the parameter file as well, so `-p path/to/file -var new_var` will set the `var` from the parameter file to `new_var` for a given run.
 
@@ -14,9 +14,9 @@ The Community Diagnostics Package (CDP) is a framework for creating new climate 
 
 * **Metric**: Metric classes calculate a given metric, all of which inherit from `CDPMetric`. A metric class must have a defined `compute()` function, which is called by the driver. One can create Metric classes to compute the root mean square, correlation, etc.
 
-* **IO**: Used for file I/O and inherits from `cdp_io`. Must define the `read()` and `write()` functions.
+* **IO**: Used for file I/O and inherits from `CDPIO`. Must define the `read()` and `write()` functions.
 
-* **Provenance**: Inherits from `cdp_provenance`. Must define the `export_prov()` function which exports the provenance.
+* **Provenance**: Inherits from `CDPProvenance`. Must define the `export_prov()` function which exports the provenance.
 
 * More to come soon.
 
