@@ -25,7 +25,7 @@ To begin creating a diagnostics package using CDP, you'll need to have [Anaconda
 
 Then, install CDP using the command below and `import cdp` to being.
 
-`conda install -c uvcdat cdp=1.0.0`
+`conda install -c uvcdat cdp`
 
 # Examples
 A fork of the PCMDI Metrics Package using CDP can be viewed [here](https://github.com/zshaheen/pcmdi_metrics).
