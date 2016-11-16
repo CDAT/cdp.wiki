@@ -23,7 +23,7 @@ The Community Diagnostics Package (CDP) is a framework for creating new climate 
 # Using CDP
 To begin creating a diagnostics package using CDP, you'll need to have [Anaconda installed](https://docs.continuum.io/anaconda/install).
 
-Then, install CDP using the command below and `import cdp` to being.
+Then, install CDP using the command below and `import cdp` to begin.
 
 `conda install -c uvcdat cdp`
 
